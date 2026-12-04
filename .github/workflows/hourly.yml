@@ -3,8 +3,8 @@ name: Hourly Runner (RSS & Notifications)
 on:
   workflow_dispatch:
   schedule:
-    # 毎時0分 (UTC)
-    - cron: '0 * * * *'
+    # 毎時17分 (UTC)
+    - cron: '17 * * * *'
 
 # 権限はジョブごとに必要な分だけ付ける
 permissions: {}
