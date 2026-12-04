@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://github.com/notifications</id>
   <title>Tracking GitHub notifications</title>
-  <updated>2026-12-04T15:57:32.505791+00:00</updated>
+  <updated>2026-12-04T23:15:25.636293+00:00</updated>
   <link href="https://github.com/notifications" rel="alternate" />
   <entry>
     <id>https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.73</id>
@@ -129,5 +129,12 @@
     <updated>2026-12-04T15:28:29+00:00</updated>
     <link href="https://github.com/astral-sh/uv/releases/tag/0.13.13" />
     <summary>An extremely fast Python package and project manager, written in Rust.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/microsoft/TypeScript/releases/tag/v7.1-rc</id>
+    <title>[microsoft/TypeScript] TypeScript 7.1.1 RC</title>
+    <updated>2026-12-04T18:26:05+00:00</updated>
+    <link href="https://github.com/microsoft/TypeScript/releases/tag/v7.1-rc" />
+    <summary>TypeScript is a superset of JavaScript that compiles to clean JavaScript output.</summary>
   </entry>
 </feed>
