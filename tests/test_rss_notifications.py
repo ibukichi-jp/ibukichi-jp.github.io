@@ -67,7 +67,7 @@ def test_build_feed_escapes_and_skips_entries_without_link():
 
 @patch("rss_github_notifications.fetch_release_link")
 def test_extract_release_entries(mock_fetch_link):
-    """Release通知のみがエントリとして抽出されるかのテスト"""
+    """公開リポジトリのRelease通知のみを抽出する。"""
     mock_fetch_link.return_value = "https://github.com/owner/repo/releases/tag/v1.0"
 
     notifications = [
@@ -78,7 +78,11 @@ def test_extract_release_entries(mock_fetch_link):
                 "title": "v1.0",
                 "url": "https://api.github.com/repos/owner/repo/releases/1",
             },
-            "repository": {"full_name": "owner/repo", "description": "Awesome tool"},
+            "repository": {
+                "full_name": "owner/repo",
+                "description": "Awesome tool",
+                "private": False,
+            },
             "updated_at": "2026-10-15T10:00:00Z",
         },
         # 除外: type == Issue
@@ -88,7 +92,11 @@ def test_extract_release_entries(mock_fetch_link):
                 "title": "Bug report",
                 "url": "https://api.github.com/repos/owner/repo/issues/1",
             },
-            "repository": {"full_name": "owner/repo", "description": "Awesome tool"},
+            "repository": {
+                "full_name": "owner/repo",
+                "description": "Awesome tool",
+                "private": False,
+            },
             "updated_at": "2026-10-15T10:00:00Z",
         },
     ]
@@ -98,6 +106,39 @@ def test_extract_release_entries(mock_fetch_link):
     assert entries[0]["title"] == "[owner/repo] v1.0"
     assert entries[0]["link"] == "https://github.com/owner/repo/releases/tag/v1.0"
     assert entries[0]["summary"] == "Awesome tool"
+    mock_fetch_link.assert_called_once_with(
+        "https://api.github.com/repos/owner/repo/releases/1", {}
+    )
+
+
+@pytest.mark.parametrize(
+    "repository",
+    [
+        {"private": True, "full_name": "example/private"},
+        {"private": False, "visibility": "internal"},
+        {"full_name": "example/unknown"},
+        {"private": None},
+        {"private": "false"},
+        {"private": 0},
+        None,
+    ],
+)
+def test_skip_nonpublic_release_without_fetching_details(repository):
+    notifications = [
+        {
+            "subject": {
+                "type": "Release",
+                "title": "Not for the public feed",
+                "url": "https://api.github.com/repos/example/nonpublic/releases/1",
+            },
+            "repository": repository,
+            "updated_at": "2026-10-15T10:00:00Z",
+        }
+    ]
+
+    with patch("rss_github_notifications.fetch_release_link") as mock_fetch_link:
+        assert extract_release_entries(notifications, headers={}) == []
+        mock_fetch_link.assert_not_called()
 
 
 def test_build_feed_removes_invalid_xml_chars():
