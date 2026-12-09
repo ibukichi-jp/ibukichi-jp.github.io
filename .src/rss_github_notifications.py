@@ -82,14 +82,20 @@ def fetch_release_link(subject_url: str | None, headers: dict[str, str]) -> str:
 def extract_release_entries(
     notifications: Iterable[dict[str, Any]], headers: dict[str, str]
 ) -> list[dict[str, str]]:
-    """Build feed entries from release notifications."""
+    """Build feed entries from public repository release notifications."""
     entries: list[dict[str, str]] = []
     for notification in notifications:
         subject = notification.get("subject") or {}
         if subject.get("type") != "Release":
             continue
 
-        repository = notification.get("repository") or {}
+        repository = notification.get("repository")
+        if (
+            not isinstance(repository, dict)
+            or repository.get("private") is not False
+            or repository.get("visibility", "public") != "public"
+        ):
+            continue
         updated = notification.get("updated_at", "")
 
         repo_name = repository.get("full_name", "")
