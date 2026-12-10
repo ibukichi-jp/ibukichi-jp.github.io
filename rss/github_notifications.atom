@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://github.com/notifications</id>
   <title>Tracking GitHub notifications</title>
-  <updated>2026-12-09T16:42:09.771184+00:00</updated>
+  <updated>2026-12-10T06:53:26.441075+00:00</updated>
   <link href="https://github.com/notifications" rel="alternate" />
   <entry>
     <id>https://github.com/astral-sh/uv/releases/tag/0.13.11</id>
@@ -51,6 +51,13 @@
     <title>[vercel/next.js] v16.6.0-canary.6</title>
     <updated>2026-12-06T23:44:05+00:00</updated>
     <link href="https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.6" />
+    <summary>The React Framework</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.11</id>
+    <title>[vercel/next.js] v16.6.0-canary.11</title>
+    <updated>2026-12-09T23:45:06+00:00</updated>
+    <link href="https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.11" />
     <summary>The React Framework</summary>
   </entry>
 </feed>
