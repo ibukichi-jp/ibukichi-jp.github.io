@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://github.com/notifications</id>
   <title>Tracking GitHub notifications</title>
-  <updated>2026-12-17T07:18:08.502699+00:00</updated>
+  <updated>2026-12-17T15:04:58.372609+00:00</updated>
   <link href="https://github.com/notifications" rel="alternate" />
   <entry>
     <id>https://github.com/astral-sh/uv/releases/tag/0.13.11</id>
@@ -191,6 +191,20 @@
     <title>[vercel/next.js] v16.6.0-canary.24</title>
     <updated>2026-12-17T00:56:15+00:00</updated>
     <link href="https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.24" />
+    <summary>The React Framework</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/anchore/grype/releases/tag/v0.124.0</id>
+    <title>[anchore/grype] v0.124.0</title>
+    <updated>2026-12-17T13:52:10+00:00</updated>
+    <link href="https://github.com/anchore/grype/releases/tag/v0.124.0" />
+    <summary>A vulnerability scanner for container images and filesystems</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/vercel/next.js/releases/tag/v16.5.3</id>
+    <title>[vercel/next.js] v16.5.3</title>
+    <updated>2026-12-17T14:03:47+00:00</updated>
+    <link href="https://github.com/vercel/next.js/releases/tag/v16.5.3" />
     <summary>The React Framework</summary>
   </entry>
 </feed>
