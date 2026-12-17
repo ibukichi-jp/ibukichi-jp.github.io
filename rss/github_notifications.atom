@@ -2,36 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://github.com/notifications</id>
   <title>Tracking GitHub notifications</title>
-  <updated>2026-12-17T19:45:08.549565+00:00</updated>
+  <updated>2026-12-17T23:38:27.866258+00:00</updated>
   <link href="https://github.com/notifications" rel="alternate" />
-  <entry>
-    <id>https://github.com/astral-sh/uv/releases/tag/0.13.11</id>
-    <title>[astral-sh/uv] 0.13.11</title>
-    <updated>2026-12-01T18:58:21+00:00</updated>
-    <link href="https://github.com/astral-sh/uv/releases/tag/0.13.11" />
-    <summary>An extremely fast Python package and project manager, written in Rust.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/astral-sh/setup-uv/releases/tag/v10.4.1</id>
-    <title>[astral-sh/setup-uv] v10.4.1 🌈</title>
-    <updated>2026-12-01T19:17:39+00:00</updated>
-    <link href="https://github.com/astral-sh/setup-uv/releases/tag/v10.4.1" />
-    <summary>Set up your GitHub Actions workflow with a specific version of https://docs.astral.sh/uv/</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/astral-sh/uv/releases/tag/0.13.12</id>
-    <title>[astral-sh/uv] 0.13.12</title>
-    <updated>2026-12-01T22:26:11+00:00</updated>
-    <link href="https://github.com/astral-sh/uv/releases/tag/0.13.12" />
-    <summary>An extremely fast Python package and project manager, written in Rust.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/vercel/next.js/releases/tag/v16.5.0</id>
-    <title>[vercel/next.js] v16.5.0</title>
-    <updated>2026-12-02T18:49:44+00:00</updated>
-    <link href="https://github.com/vercel/next.js/releases/tag/v16.5.0" />
-    <summary>The React Framework</summary>
-  </entry>
   <entry>
     <id>https://github.com/astral-sh/setup-uv/releases/tag/v10.4.2</id>
     <title>[astral-sh/setup-uv] v10.4.2 🌈 Respect the mirror setting when selecting the version manifest</title>
@@ -206,5 +178,61 @@
     <updated>2026-12-17T14:03:47+00:00</updated>
     <link href="https://github.com/vercel/next.js/releases/tag/v16.5.3" />
     <summary>The React Framework</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/microsoft/TypeScript/releases/tag/v7.1.2</id>
+    <title>[microsoft/TypeScript] TypeScript 7.1.2</title>
+    <updated>2026-12-17T21:14:01+00:00</updated>
+    <link href="https://github.com/microsoft/TypeScript/releases/tag/v7.1.2" />
+    <summary>TypeScript is a superset of JavaScript that compiles to clean JavaScript output.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/php/php-src/releases/tag/php-8.6.1</id>
+    <title>[php/php-src] PHP 8.6.1</title>
+    <updated>2026-12-17T21:48:34+00:00</updated>
+    <link href="https://github.com/php/php-src/releases/tag/php-8.6.1" />
+    <summary>The PHP Interpreter</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/php/php-src/releases/tag/php-8.5.14</id>
+    <title>[php/php-src] PHP 8.5.14</title>
+    <updated>2026-12-17T21:49:33+00:00</updated>
+    <link href="https://github.com/php/php-src/releases/tag/php-8.5.14" />
+    <summary>The PHP Interpreter</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/php/php-src/releases/tag/php-8.4.29</id>
+    <title>[php/php-src] PHP 8.4.29</title>
+    <updated>2026-12-17T21:50:38+00:00</updated>
+    <link href="https://github.com/php/php-src/releases/tag/php-8.4.29" />
+    <summary>The PHP Interpreter</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/php/php-src/releases/tag/php-8.3.38</id>
+    <title>[php/php-src] PHP 8.3.38</title>
+    <updated>2026-12-17T21:51:23+00:00</updated>
+    <link href="https://github.com/php/php-src/releases/tag/php-8.3.38" />
+    <summary>The PHP Interpreter</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/php/php-src/releases/tag/php-8.2.37</id>
+    <title>[php/php-src] PHP 8.2.37</title>
+    <updated>2026-12-17T21:52:08+00:00</updated>
+    <link href="https://github.com/php/php-src/releases/tag/php-8.2.37" />
+    <summary>The PHP Interpreter</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/microsoft/TypeScript/releases/tag/vscode-typescript/v1.1.0</id>
+    <title>[microsoft/TypeScript] vscode-typescript/v1.1.0</title>
+    <updated>2026-12-17T22:49:47+00:00</updated>
+    <link href="https://github.com/microsoft/TypeScript/releases/tag/vscode-typescript/v1.1.0" />
+    <summary>TypeScript is a superset of JavaScript that compiles to clean JavaScript output.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/astral-sh/uv/releases/tag/0.14.0</id>
+    <title>[astral-sh/uv] 0.14.0</title>
+    <updated>2026-12-17T23:00:10+00:00</updated>
+    <link href="https://github.com/astral-sh/uv/releases/tag/0.14.0" />
+    <summary>An extremely fast Python package and project manager, written in Rust.</summary>
   </entry>
 </feed>
