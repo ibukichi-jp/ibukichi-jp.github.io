@@ -2,8 +2,43 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://github.com/notifications</id>
   <title>Tracking GitHub notifications</title>
-  <updated>2026-12-19T06:25:56.897979+00:00</updated>
+  <updated>2026-12-19T13:14:47.124986+00:00</updated>
   <link href="https://github.com/notifications" rel="alternate" />
+  <entry>
+    <id>https://github.com/astral-sh/uv/releases/tag/0.13.11</id>
+    <title>[astral-sh/uv] 0.13.11</title>
+    <updated>2026-12-01T18:58:21+00:00</updated>
+    <link href="https://github.com/astral-sh/uv/releases/tag/0.13.11" />
+    <summary>An extremely fast Python package and project manager, written in Rust.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/astral-sh/setup-uv/releases/tag/v10.4.1</id>
+    <title>[astral-sh/setup-uv] v10.4.1 🌈</title>
+    <updated>2026-12-01T19:17:39+00:00</updated>
+    <link href="https://github.com/astral-sh/setup-uv/releases/tag/v10.4.1" />
+    <summary>Set up your GitHub Actions workflow with a specific version of https://docs.astral.sh/uv/</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/astral-sh/uv/releases/tag/0.13.12</id>
+    <title>[astral-sh/uv] 0.13.12</title>
+    <updated>2026-12-01T22:26:11+00:00</updated>
+    <link href="https://github.com/astral-sh/uv/releases/tag/0.13.12" />
+    <summary>An extremely fast Python package and project manager, written in Rust.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/vercel/next.js/releases/tag/v16.5.0</id>
+    <title>[vercel/next.js] v16.5.0</title>
+    <updated>2026-12-02T18:49:44+00:00</updated>
+    <link href="https://github.com/vercel/next.js/releases/tag/v16.5.0" />
+    <summary>The React Framework</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/astral-sh/setup-uv/releases/tag/v10.4.2</id>
+    <title>[astral-sh/setup-uv] v10.4.2 🌈 Respect the mirror setting when selecting the version manifest</title>
+    <updated>2026-12-03T10:31:49+00:00</updated>
+    <link href="https://github.com/astral-sh/setup-uv/releases/tag/v10.4.2" />
+    <summary>Set up your GitHub Actions workflow with a specific version of https://docs.astral.sh/uv/</summary>
+  </entry>
   <entry>
     <id>https://github.com/astral-sh/uv/releases/tag/0.13.13</id>
     <title>[astral-sh/uv] 0.13.13</title>
@@ -68,34 +103,6 @@
     <summary>An extremely fast Python package and project manager, written in Rust.</summary>
   </entry>
   <entry>
-    <id>https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.17</id>
-    <title>[vercel/next.js] v16.6.0-canary.17</title>
-    <updated>2026-12-12T23:53:28+00:00</updated>
-    <link href="https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.17" />
-    <summary>The React Framework</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.18</id>
-    <title>[vercel/next.js] v16.6.0-canary.18</title>
-    <updated>2026-12-13T23:48:31+00:00</updated>
-    <link href="https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.18" />
-    <summary>The React Framework</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.19</id>
-    <title>[vercel/next.js] v16.6.0-canary.19</title>
-    <updated>2026-12-14T23:50:42+00:00</updated>
-    <link href="https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.19" />
-    <summary>The React Framework</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.20</id>
-    <title>[vercel/next.js] v16.6.0-canary.20</title>
-    <updated>2026-12-15T12:23:44+00:00</updated>
-    <link href="https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.20" />
-    <summary>The React Framework</summary>
-  </entry>
-  <entry>
     <id>https://github.com/vercel/next.js/releases/tag/v16.5.2</id>
     <title>[vercel/next.js] v16.5.2</title>
     <updated>2026-12-15T21:24:04+00:00</updated>
@@ -110,32 +117,11 @@
     <summary>The React Framework</summary>
   </entry>
   <entry>
-    <id>https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.21</id>
-    <title>[vercel/next.js] v16.6.0-canary.21</title>
-    <updated>2026-12-15T23:51:31+00:00</updated>
-    <link href="https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.21" />
-    <summary>The React Framework</summary>
-  </entry>
-  <entry>
     <id>https://github.com/astral-sh/uv/releases/tag/0.13.16</id>
     <title>[astral-sh/uv] 0.13.16</title>
     <updated>2026-12-16T03:51:59+00:00</updated>
     <link href="https://github.com/astral-sh/uv/releases/tag/0.13.16" />
     <summary>An extremely fast Python package and project manager, written in Rust.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.22</id>
-    <title>[vercel/next.js] v16.6.0-canary.22</title>
-    <updated>2026-12-16T12:00:23+00:00</updated>
-    <link href="https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.22" />
-    <summary>The React Framework</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.23</id>
-    <title>[vercel/next.js] v16.6.0-canary.23</title>
-    <updated>2026-12-16T18:57:26+00:00</updated>
-    <link href="https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.23" />
-    <summary>The React Framework</summary>
   </entry>
   <entry>
     <id>https://github.com/anchore/syft/releases/tag/v1.58.0</id>
@@ -150,13 +136,6 @@
     <updated>2026-12-16T21:39:50+00:00</updated>
     <link href="https://github.com/astral-sh/uv/releases/tag/0.13.17" />
     <summary>An extremely fast Python package and project manager, written in Rust.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.24</id>
-    <title>[vercel/next.js] v16.6.0-canary.24</title>
-    <updated>2026-12-17T00:56:15+00:00</updated>
-    <link href="https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.24" />
-    <summary>The React Framework</summary>
   </entry>
   <entry>
     <id>https://github.com/anchore/grype/releases/tag/v0.124.0</id>
@@ -227,19 +206,5 @@
     <updated>2026-12-17T23:00:10+00:00</updated>
     <link href="https://github.com/astral-sh/uv/releases/tag/0.14.0" />
     <summary>An extremely fast Python package and project manager, written in Rust.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.25</id>
-    <title>[vercel/next.js] v16.6.0-canary.25</title>
-    <updated>2026-12-17T23:47:36+00:00</updated>
-    <link href="https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.25" />
-    <summary>The React Framework</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.26</id>
-    <title>[vercel/next.js] v16.6.0-canary.26</title>
-    <updated>2026-12-18T23:42:31+00:00</updated>
-    <link href="https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.26" />
-    <summary>The React Framework</summary>
   </entry>
 </feed>
