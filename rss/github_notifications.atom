@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://github.com/notifications</id>
   <title>Tracking GitHub notifications</title>
-  <updated>2026-12-20T04:58:39.665464+00:00</updated>
+  <updated>2026-12-20T10:49:57.746319+00:00</updated>
   <link href="https://github.com/notifications" rel="alternate" />
   <entry>
     <id>https://github.com/astral-sh/uv/releases/tag/0.13.11</id>
@@ -47,20 +47,6 @@
     <summary>An extremely fast Python package and project manager, written in Rust.</summary>
   </entry>
   <entry>
-    <id>https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.6</id>
-    <title>[vercel/next.js] v16.6.0-canary.6</title>
-    <updated>2026-12-06T23:44:05+00:00</updated>
-    <link href="https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.6" />
-    <summary>The React Framework</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.11</id>
-    <title>[vercel/next.js] v16.6.0-canary.11</title>
-    <updated>2026-12-09T23:45:06+00:00</updated>
-    <link href="https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.11" />
-    <summary>The React Framework</summary>
-  </entry>
-  <entry>
     <id>https://github.com/vercel/next.js/releases/tag/v16.5.1</id>
     <title>[vercel/next.js] v16.5.1</title>
     <updated>2026-12-10T14:07:16+00:00</updated>
@@ -73,27 +59,6 @@
     <updated>2026-12-10T15:16:48+00:00</updated>
     <link href="https://github.com/astral-sh/uv/releases/tag/0.13.14" />
     <summary>An extremely fast Python package and project manager, written in Rust.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.12</id>
-    <title>[vercel/next.js] v16.6.0-canary.12</title>
-    <updated>2026-12-11T00:23:17+00:00</updated>
-    <link href="https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.12" />
-    <summary>The React Framework</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.15</id>
-    <title>[vercel/next.js] v16.6.0-canary.15</title>
-    <updated>2026-12-11T13:30:24+00:00</updated>
-    <link href="https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.15" />
-    <summary>The React Framework</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.16</id>
-    <title>[vercel/next.js] v16.6.0-canary.16</title>
-    <updated>2026-12-12T00:06:03+00:00</updated>
-    <link href="https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.16" />
-    <summary>The React Framework</summary>
   </entry>
   <entry>
     <id>https://github.com/astral-sh/uv/releases/tag/0.13.15</id>
@@ -152,66 +117,10 @@
     <summary>The React Framework</summary>
   </entry>
   <entry>
-    <id>https://github.com/microsoft/TypeScript/releases/tag/v7.1.2</id>
-    <title>[microsoft/TypeScript] TypeScript 7.1.2</title>
-    <updated>2026-12-17T21:14:01+00:00</updated>
-    <link href="https://github.com/microsoft/TypeScript/releases/tag/v7.1.2" />
-    <summary>TypeScript is a superset of JavaScript that compiles to clean JavaScript output.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/php/php-src/releases/tag/php-8.6.1</id>
-    <title>[php/php-src] PHP 8.6.1</title>
-    <updated>2026-12-17T21:48:34+00:00</updated>
-    <link href="https://github.com/php/php-src/releases/tag/php-8.6.1" />
-    <summary>The PHP Interpreter</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/php/php-src/releases/tag/php-8.5.14</id>
-    <title>[php/php-src] PHP 8.5.14</title>
-    <updated>2026-12-17T21:49:33+00:00</updated>
-    <link href="https://github.com/php/php-src/releases/tag/php-8.5.14" />
-    <summary>The PHP Interpreter</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/php/php-src/releases/tag/php-8.4.29</id>
-    <title>[php/php-src] PHP 8.4.29</title>
-    <updated>2026-12-17T21:50:38+00:00</updated>
-    <link href="https://github.com/php/php-src/releases/tag/php-8.4.29" />
-    <summary>The PHP Interpreter</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/php/php-src/releases/tag/php-8.3.38</id>
-    <title>[php/php-src] PHP 8.3.38</title>
-    <updated>2026-12-17T21:51:23+00:00</updated>
-    <link href="https://github.com/php/php-src/releases/tag/php-8.3.38" />
-    <summary>The PHP Interpreter</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/php/php-src/releases/tag/php-8.2.37</id>
-    <title>[php/php-src] PHP 8.2.37</title>
-    <updated>2026-12-17T21:52:08+00:00</updated>
-    <link href="https://github.com/php/php-src/releases/tag/php-8.2.37" />
-    <summary>The PHP Interpreter</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/microsoft/TypeScript/releases/tag/vscode-typescript/v1.1.0</id>
-    <title>[microsoft/TypeScript] vscode-typescript/v1.1.0</title>
-    <updated>2026-12-17T22:49:47+00:00</updated>
-    <link href="https://github.com/microsoft/TypeScript/releases/tag/vscode-typescript/v1.1.0" />
-    <summary>TypeScript is a superset of JavaScript that compiles to clean JavaScript output.</summary>
-  </entry>
-  <entry>
     <id>https://github.com/astral-sh/uv/releases/tag/0.14.0</id>
     <title>[astral-sh/uv] 0.14.0</title>
     <updated>2026-12-17T23:00:10+00:00</updated>
     <link href="https://github.com/astral-sh/uv/releases/tag/0.14.0" />
     <summary>An extremely fast Python package and project manager, written in Rust.</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.27</id>
-    <title>[vercel/next.js] v16.6.0-canary.27</title>
-    <updated>2026-12-19T23:40:01+00:00</updated>
-    <link href="https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.27" />
-    <summary>The React Framework</summary>
   </entry>
 </feed>
