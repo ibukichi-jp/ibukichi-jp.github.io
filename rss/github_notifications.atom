@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://github.com/notifications</id>
   <title>Tracking GitHub notifications</title>
-  <updated>2026-12-20T10:49:57.746319+00:00</updated>
+  <updated>2026-12-20T16:09:05.724711+00:00</updated>
   <link href="https://github.com/notifications" rel="alternate" />
   <entry>
     <id>https://github.com/astral-sh/uv/releases/tag/0.13.11</id>
